@@ -11,4 +11,3 @@ samconfig.toml
 tfplan
 *tfplan
 .terraform.tfstate.lock.info
-.terraform.
