@@ -6,6 +6,8 @@ local-output.json
 dist/
 samconfig.toml
 .env
+
+# Terraform
 .terraform/
 *.tfstate
 *.tfstate.*
