@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.aws-sam/
+local-output.json
+dist/
+samconfig.toml
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+.terraform.tfstate.lock.info
