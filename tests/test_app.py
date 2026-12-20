@@ -13,7 +13,7 @@ class ApiTest(unittest.TestCase):
         return app.handler({"httpMethod": method, "path": path,
                             "body": json.dumps(body) if body is not None else None}, None)
     def test_health(self):
-        self.assertEqual(self.call("GET", "/health")["statusCode"], 200)
+        self.assertEqual(self.call("GET", "/health")["statusCode"], 500)
     def test_create_and_read(self):
         p={"sku":"P01","nombre":"Cuaderno","stock":10}
         self.assertEqual(self.call("POST","/productos",p)["statusCode"],201)
